@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dnrf2c18ri7es"]
+
+[ext_resource type="Texture2D" uid="uid://dsfto2qf4xfep" path="res://art/Game Ball-1.png.png" id="1_gk6bx"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_lww6v"]
+friction = 0.16
+bounce = 0.8
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_3tj6u"]
+radius = 7.071068
+
+[node name="GameBall" type="RigidBody2D" unique_id=2131669967]
+physics_material_override = SubResource("PhysicsMaterial_lww6v")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1357985802]
+position = Vector2(14, -18)
+shape = SubResource("CircleShape2D_3tj6u")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=685181769]
+position = Vector2(13, -17)
+texture = ExtResource("1_gk6bx")

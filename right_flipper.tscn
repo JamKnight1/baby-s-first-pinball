@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cf03bmhd7egif"]
+
+[ext_resource type="Script" uid="uid://16dggg021fft" path="res://left_flipper.gd" id="1_2uo5k"]
+[ext_resource type="Texture2D" uid="uid://ccdwpn0tj2tv6" path="res://art/Flapper.png" id="2_m3sww"]
+[ext_resource type="Script" uid="uid://docpncyk5w23u" path="res://sprite_2d.gd" id="3_lpwaa"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_3jh3e"]
+radius = 4.29814
+height = 23.68248
+
+[node name="Right Flipper" type="RigidBody2D" unique_id=1363688498]
+script = ExtResource("1_2uo5k")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1127015329]
+position = Vector2(-6, -2)
+rotation = 0.74351025
+shape = SubResource("CapsuleShape2D_3jh3e")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=425948175]
+position = Vector2(-1, -4)
+rotation = 1.5707964
+texture = ExtResource("2_m3sww")
+script = ExtResource("3_lpwaa")

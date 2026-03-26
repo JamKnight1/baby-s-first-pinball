@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://cjjij4eadd3s"]
+
+[ext_resource type="Script" uid="uid://bhfg5wyo65jpe" path="res://static_body_2d.gd" id="1_c0age"]
+[ext_resource type="Texture2D" uid="uid://0m0htts13u0h" path="res://art/Bumper.png" id="2_hvtbm"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g0k12"]
+radius = 8.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_68cvf"]
+radius = 8.0
+height = 26.0
+
+[node name="StaticBody2D" type="StaticBody2D" unique_id=1223325112]
+script = ExtResource("1_c0age")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=846089444]
+texture = ExtResource("2_hvtbm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=239094180]
+position = Vector2(1, -6)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_g0k12")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=292672545]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1715564634]
+position = Vector2(1, -6)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_68cvf")
